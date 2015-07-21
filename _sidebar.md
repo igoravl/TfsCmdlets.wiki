@@ -4,60 +4,60 @@
 
 ### [Areas and Iterations](AreaIteration) ###
 
-- [Get-TfsArea](AreaIteration/Get-TfsArea)
-- [Get-TfsIteration](AreaIteration/Get-TfsIteration)
-- [Move-TfsArea](AreaIteration/Move-TfsArea)
-- [Move-TfsIteration](AreaIteration/Move-TfsIteration)
-- [New-TfsArea](AreaIteration/New-TfsArea)
-- [New-TfsIteration](AreaIteration/New-TfsIteration)
-- [Remove-TfsArea](AreaIteration/Remove-TfsArea)
-- [Remove-TfsIteration](AreaIteration/Remove-TfsIteration)
-- [Rename-TfsArea](AreaIteration/Rename-TfsArea)
-- [Rename-TfsIteration](AreaIteration/Rename-TfsIteration)
-- [Set-TfsArea](AreaIteration/Set-TfsArea)
-- [Set-TfsIteration](AreaIteration/Set-TfsIteration)
+- [Get-TfsArea](Get-TfsArea)
+- [Get-TfsIteration](Get-TfsIteration)
+- [Move-TfsArea](Move-TfsArea)
+- [Move-TfsIteration](Move-TfsIteration)
+- [New-TfsArea](New-TfsArea)
+- [New-TfsIteration](New-TfsIteration)
+- [Remove-TfsArea](Remove-TfsArea)
+- [Remove-TfsIteration](Remove-TfsIteration)
+- [Rename-TfsArea](Rename-TfsArea)
+- [Rename-TfsIteration](Rename-TfsIteration)
+- [Set-TfsArea](Set-TfsArea)
+- [Set-TfsIteration](Set-TfsIteration)
 
 ### [Configuration Server](ConfigServer) ###
 
-- [Get-TfsConfigurationServer](ConfigServer/Get-TfsConfigurationServer)
-- [Get-TfsConfigurationServerConnectionString](ConfigServer/Get-TfsConfigurationServerConnectionString)
-- [Get-TfsRegisteredConfigurationServer](ConfigServer/Get-TfsRegisteredConfigurationServer)
+- [Get-TfsConfigurationServer](Get-TfsConfigurationServer)
+- [Get-TfsConfigurationServerConnectionString](Get-TfsConfigurationServerConnectionString)
+- [Get-TfsRegisteredConfigurationServer](Get-TfsRegisteredConfigurationServer)
 
 ### [Connection](Connection) ###
 
-- [Connect-TfsConfigurationServer](Connection/Connect-TfsConfigurationServer)
-- [Connect-TfsTeamProject](Connection/Connect-TfsTeamProject)
-- [Connect-TfsTeamProjectCollection](Connection/Connect-TfsTeamProjectCollection)
-- [Disconnect-TfsConfigurationServer](Connection/Disconnect-TfsConfigurationServer)
-- [Disconnect-TfsTeamProject](Connection/Disconnect-TfsTeamProject)
-- [Disconnect-TfsTeamProjectCollection](Connection/Disconnect-TfsTeamProjectCollection)
+- [Connect-TfsConfigurationServer](Connect-TfsConfigurationServer)
+- [Connect-TfsTeamProject](Connect-TfsTeamProject)
+- [Connect-TfsTeamProjectCollection](Connect-TfsTeamProjectCollection)
+- [Disconnect-TfsConfigurationServer](Disconnect-TfsConfigurationServer)
+- [Disconnect-TfsTeamProject](Disconnect-TfsTeamProject)
+- [Disconnect-TfsTeamProjectCollection](Disconnect-TfsTeamProjectCollection)
 
 ### [Global Lists](GlobalList) ###
 
-- [Export-TfsGlobalList](GlobalList/Export-TfsGlobalList)
-- [Get-TfsGlobalList](GlobalList/Get-TfsGlobalList)
-- [Import-TfsGlobalList](GlobalList/Import-TfsGlobalList)
-- [New-TfsGlobalList](GlobalList/New-TfsGlobalList)
-- [Remove-TfsGlobalList](GlobalList/Remove-TfsGlobalList)
-- [Set-TfsGlobalList](GlobalList/Set-TfsGlobalList)
+- [Export-TfsGlobalList](Export-TfsGlobalList)
+- [Get-TfsGlobalList](Get-TfsGlobalList)
+- [Import-TfsGlobalList](Import-TfsGlobalList)
+- [New-TfsGlobalList](New-TfsGlobalList)
+- [Remove-TfsGlobalList](Remove-TfsGlobalList)
+- [Set-TfsGlobalList](Set-TfsGlobalList)
 
 ### [Git Repositories](Git) ###
 
-- [New-TfsGitRepository](Git/New-TfsGitRepository)
+- [New-TfsGitRepository](New-TfsGitRepository)
 
 ### [Process Templates](ProcessTemplate) ###
 
-- [Export-TfsProcessTemplate](ProcessTemplate/Export-TfsProcessTemplate)
-- [Get-TfsProcessTemplate](ProcessTemplate/Get-TfsProcessTemplate)
+- [Export-TfsProcessTemplate](Export-TfsProcessTemplate)
+- [Get-TfsProcessTemplate](Get-TfsProcessTemplate)
 
 ### [Teams](Team) ###
 
-- [Add-TfsTeamField](Team/Add-TfsTeamField)
-- [Get-TfsTeam](Team/Get-TfsTeam)
-- [Get-TfsTeamSettingsConfigurationService](Team/Get-TfsTeamSettingsConfigurationService)
-- [New-TfsTeam](Team/New-TfsTeam)
-- [Remove-TfsTeam](Team/Remove-TfsTeam)
-- [Set-TfsTeam](Team/Set-TfsTeam)
+- [Add-TfsTeamField](Add-TfsTeamField)
+- [Get-TfsTeam](Get-TfsTeam)
+- [Get-TfsTeamSettingsConfigurationService](Get-TfsTeamSettingsConfigurationService)
+- [New-TfsTeam](New-TfsTeam)
+- [Remove-TfsTeam](Remove-TfsTeam)
+- [Set-TfsTeam](Set-TfsTeam)
 
 ### [Team Projects](TeamProject) ###
 
@@ -65,28 +65,28 @@ Gets a TFS Team Project.
 
 ### [Team Project Collections](TeamProjectCollection) ###
 
-- [Dismount-TfsTeamProjectCollection](TeamProjectCollection/Dismount-TfsTeamProjectCollection)
-- [Get-TfsRegisteredTeamProjectCollection](TeamProjectCollection/Get-TfsRegisteredTeamProjectCollection)
-- [Get-TfsTeamProjectCollection](TeamProjectCollection/Get-TfsTeamProjectCollection)
-- [Mount-TfsTeamProjectCollection](TeamProjectCollection/Mount-TfsTeamProjectCollection)
-- [New-TfsTeamProjectCollection](TeamProjectCollection/New-TfsTeamProjectCollection)
-- [Remove-TfsTeamProjectCollection](TeamProjectCollection/Remove-TfsTeamProjectCollection)
-- [Start-TfsTeamProjectCollection](TeamProjectCollection/Start-TfsTeamProjectCollection)
+- [Dismount-TfsTeamProjectCollection](Dismount-TfsTeamProjectCollection)
+- [Get-TfsRegisteredTeamProjectCollection](Get-TfsRegisteredTeamProjectCollection)
+- [Get-TfsTeamProjectCollection](Get-TfsTeamProjectCollection)
+- [Mount-TfsTeamProjectCollection](Mount-TfsTeamProjectCollection)
+- [New-TfsTeamProjectCollection](New-TfsTeamProjectCollection)
+- [Remove-TfsTeamProjectCollection](Remove-TfsTeamProjectCollection)
+- [Start-TfsTeamProjectCollection](Start-TfsTeamProjectCollection)
 
 ### [WorkItem](WorkItem) ###
 
-- [Export-TfsWorkItemType](WorkItem/Export-TfsWorkItemType)
-- [Get-TfsWorkItem](WorkItem/Get-TfsWorkItem)
-- [Get-TfsWorkItemType](WorkItem/Get-TfsWorkItemType)
-- [Import-TfsWorkItemType](WorkItem/Import-TfsWorkItemType)
-- [New-TfsWorkItem](WorkItem/New-TfsWorkItem)
-- [Remove-TfsWorkItem](WorkItem/Remove-TfsWorkItem)
+- [Export-TfsWorkItemType](Export-TfsWorkItemType)
+- [Get-TfsWorkItem](Get-TfsWorkItem)
+- [Get-TfsWorkItemType](Get-TfsWorkItemType)
+- [Import-TfsWorkItemType](Import-TfsWorkItemType)
+- [New-TfsWorkItem](New-TfsWorkItem)
+- [Remove-TfsWorkItem](Remove-TfsWorkItem)
 
 ### [XAML Builds](XamlBuild) ###
 
-- [Get-TfsXamlBuildAgent](XamlBuild/Get-TfsXamlBuildAgent)
-- [Get-TfsXamlBuildController](XamlBuild/Get-TfsXamlBuildController)
-- [Get-TfsXamlBuildDefinition](XamlBuild/Get-TfsXamlBuildDefinition)
-- [Get-TfsXamlBuildQueue](XamlBuild/Get-TfsXamlBuildQueue)
-- [New-TfsBuildService](XamlBuild/New-TfsBuildService)
-- [Start-TfsXamlBuild](XamlBuild/Start-TfsXamlBuild)
+- [Get-TfsXamlBuildAgent](Get-TfsXamlBuildAgent)
+- [Get-TfsXamlBuildController](Get-TfsXamlBuildController)
+- [Get-TfsXamlBuildDefinition](Get-TfsXamlBuildDefinition)
+- [Get-TfsXamlBuildQueue](Get-TfsXamlBuildQueue)
+- [New-TfsBuildService](New-TfsBuildService)
+- [Start-TfsXamlBuild](Start-TfsXamlBuild)
