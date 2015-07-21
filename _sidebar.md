@@ -61,7 +61,7 @@
 
 ### [Team Projects](TeamProject) ###
 
-Gets a TFS Team Project.
+- [Get-TfsTeamProject](Get-TfsTeamProject)
 
 ### [Team Project Collections](TeamProjectCollection) ###
 
