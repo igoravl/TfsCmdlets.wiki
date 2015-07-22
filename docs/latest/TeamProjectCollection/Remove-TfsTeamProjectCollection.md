@@ -1,4 +1,4 @@
-# Remove-TfsTeamProjectCollection
+﻿# Remove-TfsTeamProjectCollection
 
 
 Remove-TfsTeamProjectCollection [-Collection] <Object> [-Server <Object>] [-Timeout <timespan>] [-Credential <pscredential>] [-WhatIf] [-Confirm] [<CommonParameters>]

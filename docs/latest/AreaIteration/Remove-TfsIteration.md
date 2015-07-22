@@ -1,4 +1,4 @@
-# Remove-TfsIteration
+﻿# Remove-TfsIteration
 
 
 Remove-TfsIteration [-Iteration] <Object> [[-MoveTo] <Object>] [-Project <Object>] [-Collection <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]

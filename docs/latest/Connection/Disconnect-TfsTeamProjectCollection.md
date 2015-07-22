@@ -1,4 +1,4 @@
-# Disconnect-TfsTeamProjectCollection
+﻿# Disconnect-TfsTeamProjectCollection
 
 Disconnects from the currently connected TFS Team Project Collection
 

@@ -1,4 +1,4 @@
-# Set-TfsArea
+﻿# Set-TfsArea
 
 
 Set-TfsArea [-Area] <Object> [-NewName <string>] [-MoveBy <int>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]

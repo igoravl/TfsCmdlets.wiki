@@ -1,4 +1,4 @@
-# Rename-TfsIteration
+﻿# Rename-TfsIteration
 
 
 Rename-TfsIteration [-Iteration] <Object> [[-NewName] <string>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]

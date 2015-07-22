@@ -1,4 +1,4 @@
-# Set-TfsGlobalList
+﻿# Set-TfsGlobalList
 
 
 Set-TfsGlobalList -Name <string> [-Add <string[]>] [-Remove <string[]>] [-Force] [-Collection <Object>] [<CommonParameters>]

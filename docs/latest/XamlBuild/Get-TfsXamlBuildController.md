@@ -1,4 +1,4 @@
-# Get-TfsXamlBuildController
+﻿# Get-TfsXamlBuildController
 
 
 Get-TfsXamlBuildController [[-BuildController] <Object>] [-Collection <Object>] [<CommonParameters>]

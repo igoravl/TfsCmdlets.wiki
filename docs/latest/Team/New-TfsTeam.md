@@ -1,4 +1,4 @@
-# New-TfsTeam
+﻿# New-TfsTeam
 
 
 New-TfsTeam [-Name] <string> [-Project] <string> [[-Description] <string>] [[-Picture] <string>] [[-WorkingDays] <DayOfWeek[]>] [[-Collection] <TfsTeamProjectCollection>] [-ShowBugsInBacklog] [-Default] [<CommonParameters>]

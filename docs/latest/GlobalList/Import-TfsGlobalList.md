@@ -1,4 +1,4 @@
-# Import-TfsGlobalList
+﻿# Import-TfsGlobalList
 
 
 Import-TfsGlobalList [-Xml] <xml> [[-Collection] <Object>] [<CommonParameters>]

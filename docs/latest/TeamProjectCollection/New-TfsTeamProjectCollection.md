@@ -1,4 +1,4 @@
-# New-TfsTeamProjectCollection
+﻿# New-TfsTeamProjectCollection
 
 
 New-TfsTeamProjectCollection [-Name] <string> -DatabaseServer <string> [-Description <string>] [-DatabaseName <string>] [-Default] [-UseExistingDatabase] [-InitialState <string>] [-PollingInterval <int>] [-Timeout <timespan>] [-Server <Object>] [-Credential <pscredential>] [<CommonParameters>]

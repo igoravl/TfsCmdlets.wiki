@@ -1,4 +1,4 @@
-# Add-TfsTeamField
+﻿# Add-TfsTeamField
 
 
 Add-TfsTeamField [-TfsCollection] <TfsTeamProjectCollection> [-TfsTeamProject] <ProjectInfo> [-TfsTeam] <TeamFoundationTeam> [-TeamFieldValue] <string> [<CommonParameters>]

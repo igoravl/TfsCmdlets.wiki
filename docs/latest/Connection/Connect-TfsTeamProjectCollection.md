@@ -1,4 +1,4 @@
-# Connect-TfsTeamProjectCollection
+﻿# Connect-TfsTeamProjectCollection
 
 Connects to a TFS Team Project Collection.
 

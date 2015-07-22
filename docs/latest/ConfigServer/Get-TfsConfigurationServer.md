@@ -1,4 +1,4 @@
-# Get-TfsConfigurationServer
+﻿# Get-TfsConfigurationServer
 
 
 Get-TfsConfigurationServer [[-Server] <Object>] [[-Credential] <pscredential>] [<CommonParameters>]

@@ -1,4 +1,4 @@
-# Get-TfsTeamProjectCollection
+﻿# Get-TfsTeamProjectCollection
 
 Gets a TFS Team Project Collection.
 

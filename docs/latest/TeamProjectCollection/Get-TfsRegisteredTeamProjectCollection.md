@@ -1,4 +1,4 @@
-# Get-TfsRegisteredTeamProjectCollection
+﻿# Get-TfsRegisteredTeamProjectCollection
 
 
 

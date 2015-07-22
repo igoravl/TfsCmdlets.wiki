@@ -1,4 +1,4 @@
-# Get-TfsTeam
+﻿# Get-TfsTeam
 
 
 Get-TfsTeam [-ProjectName] <string> [-Name] <string> [<CommonParameters>]

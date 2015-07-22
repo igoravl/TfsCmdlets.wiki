@@ -1,4 +1,4 @@
-# Start-TfsTeamProjectCollection
+﻿# Start-TfsTeamProjectCollection
 
 
 Start-TfsTeamProjectCollection [-Collection] <Object> [-Server <Object>] [-Credential <pscredential>] [<CommonParameters>]
