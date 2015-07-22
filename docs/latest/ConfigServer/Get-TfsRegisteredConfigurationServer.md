@@ -1,4 +1,4 @@
-﻿# Get-TfsRegisteredConfigurationServer
+# Get-TfsRegisteredConfigurationServer
 
 
 Get-TfsRegisteredConfigurationServer [[-Name] <string>] [<CommonParameters>]

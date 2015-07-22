@@ -1,4 +1,4 @@
-﻿# Get-TfsGlobalList
+# Get-TfsGlobalList
 
 
 Get-TfsGlobalList [[-Name] <string>] [[-Collection] <Object>] [<CommonParameters>]

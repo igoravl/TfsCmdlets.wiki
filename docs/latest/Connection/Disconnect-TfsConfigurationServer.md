@@ -1,4 +1,4 @@
-﻿# Disconnect-TfsConfigurationServer
+# Disconnect-TfsConfigurationServer
 
 
 Disconnect-TfsConfigurationServer 

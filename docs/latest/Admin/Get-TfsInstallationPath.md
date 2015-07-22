@@ -1,4 +1,4 @@
-﻿# Get-TfsInstallationPath
+# Get-TfsInstallationPath
 
 
 Get-TfsInstallationPath [[-Computer] <string>] [[-Component] <string>] [[-Version] <string>] [[-Credential] <pscredential>] [<CommonParameters>]

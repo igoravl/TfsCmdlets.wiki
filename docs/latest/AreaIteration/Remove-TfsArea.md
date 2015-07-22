@@ -1,4 +1,4 @@
-﻿# Remove-TfsArea
+# Remove-TfsArea
 
 
 Remove-TfsArea [-Area] <Object> [[-MoveTo] <Object>] [-Project <Object>] [-Collection <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]

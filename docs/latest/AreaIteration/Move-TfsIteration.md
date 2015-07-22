@@ -1,4 +1,4 @@
-﻿# Move-TfsIteration
+# Move-TfsIteration
 
 
 Move-TfsIteration [-Iteration] <Object> [[-Destination] <Object>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]

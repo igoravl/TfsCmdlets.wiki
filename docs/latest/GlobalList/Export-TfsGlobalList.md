@@ -1,4 +1,4 @@
-﻿# Export-TfsGlobalList
+# Export-TfsGlobalList
 
 
 Export-TfsGlobalList [[-Name] <string>] [[-Collection] <Object>] [<CommonParameters>]

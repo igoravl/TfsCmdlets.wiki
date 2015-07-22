@@ -1,4 +1,4 @@
-﻿# Get-TfsProcessTemplate
+# Get-TfsProcessTemplate
 
 
 Get-TfsProcessTemplate [[-Name] <string>] [-Collection <Object>] [<CommonParameters>]

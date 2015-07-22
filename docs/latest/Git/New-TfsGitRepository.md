@@ -1,4 +1,4 @@
-﻿# New-TfsGitRepository
+# New-TfsGitRepository
 
 
 New-TfsGitRepository [-ProjectName] <string> [-Name] <string> [<CommonParameters>]

@@ -1,4 +1,4 @@
-﻿# Connect-TfsTeamProject
+# Connect-TfsTeamProject
 
 
 Connect-TfsTeamProject [-Project] <Object> [-Collection <Object>] [-Credential <pscredential>] [-Passthru] [<CommonParameters>]

@@ -1,4 +1,4 @@
-﻿# Remove-TfsTeam
+# Remove-TfsTeam
 
 
 Remove-TfsTeam 

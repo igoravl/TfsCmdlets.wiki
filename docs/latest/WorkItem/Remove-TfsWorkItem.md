@@ -1,4 +1,4 @@
-﻿# Remove-TfsWorkItem
+# Remove-TfsWorkItem
 
 
 Remove-TfsWorkItem [-WorkItem] <Object> [-Collection <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]

@@ -1,4 +1,4 @@
-﻿# Rename-TfsArea
+# Rename-TfsArea
 
 
 Rename-TfsArea [-Area] <Object> [[-NewName] <string>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]

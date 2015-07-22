@@ -1,4 +1,4 @@
-﻿# Get-TfsTeamSettingsConfigurationService
+# Get-TfsTeamSettingsConfigurationService
 
 
 Get-TfsTeamSettingsConfigurationService [[-TfsCollection] <TfsTeamProjectCollection>]

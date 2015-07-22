@@ -1,4 +1,4 @@
-﻿# Move-TfsArea
+# Move-TfsArea
 
 
 Move-TfsArea [-Area] <Object> [[-Destination] <Object>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]

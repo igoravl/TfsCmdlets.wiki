@@ -1,4 +1,4 @@
-﻿# Dismount-TfsTeamProjectCollection
+# Dismount-TfsTeamProjectCollection
 
 
 Dismount-TfsTeamProjectCollection [-Collection] <Object> [-Server <Object>] [-Reason <string>] [-Timeout <timespan>] [-Credential <pscredential>] [-WhatIf] [-Confirm] [<CommonParameters>]

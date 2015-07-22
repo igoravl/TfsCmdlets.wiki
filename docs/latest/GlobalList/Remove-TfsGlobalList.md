@@ -1,4 +1,4 @@
-﻿# Remove-TfsGlobalList
+# Remove-TfsGlobalList
 
 
 Remove-TfsGlobalList [[-Name] <string>] [[-Collection] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]

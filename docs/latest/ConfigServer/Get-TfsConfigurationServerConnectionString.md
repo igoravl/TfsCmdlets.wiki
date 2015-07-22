@@ -1,4 +1,4 @@
-﻿# Get-TfsConfigurationServerConnectionString
+# Get-TfsConfigurationServerConnectionString
 
 
 Get-TfsConfigurationServerConnectionString [[-Computer] <string>] [[-Version] <string>] [[-Credential] <pscredential>] [<CommonParameters>]

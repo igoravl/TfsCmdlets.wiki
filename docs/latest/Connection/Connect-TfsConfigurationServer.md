@@ -1,4 +1,4 @@
-﻿# Connect-TfsConfigurationServer
+# Connect-TfsConfigurationServer
 
 Connects to a Team Foundation Server configuration server.
 

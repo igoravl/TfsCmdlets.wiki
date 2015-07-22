@@ -1,4 +1,4 @@
-﻿# Disconnect-TfsTeamProject
+# Disconnect-TfsTeamProject
 
 
 Disconnect-TfsTeamProject 

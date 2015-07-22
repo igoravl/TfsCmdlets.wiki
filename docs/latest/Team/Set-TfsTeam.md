@@ -1,4 +1,4 @@
-﻿# Set-TfsTeam
+# Set-TfsTeam
 
 
 Set-TfsTeam [-ProjectName] <string> [-Name] <string> [[-NewName] <string>] [[-Description] <string>] [[-Picture] <string>] [[-WorkingDays] <DayOfWeek[]>] [-ShowBugsInBacklog] [<CommonParameters>]

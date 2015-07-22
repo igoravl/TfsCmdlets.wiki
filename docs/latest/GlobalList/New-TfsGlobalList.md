@@ -1,4 +1,4 @@
-﻿# New-TfsGlobalList
+# New-TfsGlobalList
 
 
 New-TfsGlobalList [-Name] <string> [-Items] <string[]> [[-Collection] <Object>] [-Force] [<CommonParameters>]
