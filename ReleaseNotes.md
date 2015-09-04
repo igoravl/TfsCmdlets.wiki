@@ -1,4 +1,4 @@
-What's new in 1.0.0-alpha4 (_03/Sep/2015_)
+What's new in 1.0.0-alpha4 (_04/Sep/2015_)
 ------------------------------------------
 
 ### Improvements
