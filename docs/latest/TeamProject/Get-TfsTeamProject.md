@@ -10,7 +10,7 @@ The following abbreviations are aliases for this cmdlet:
 <a id="Syntax"></a>
 ### Syntax
 
-```
+```PowerShell
 # Get by project
 Get-TfsTeamProject [[-Project] <Object>] [[-Collection] <Object>] [-Credential <PSCredential>] [<CommonParameters>]
 
