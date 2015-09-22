@@ -22,13 +22,7 @@ Get-TfsTeamProject [[-Current]] [-Credential <PSCredential>] [<CommonParameters>
 
 ### Index
 
-[Detailed Description](#Description)
-[Parameters](#Parameters)
-[Inputs](#Inputs)
-[Outputs](#Outputs)
-[Notes](#Notes)
-[Examples](#Examples)
-[Related Topics](#RelatedTopics)
+[Detailed Description](#Description) | [Parameters](#Parameters) | [Inputs](#Inputs) | [Outputs](#Outputs) | [Notes](#Notes) | [Examples](#Examples) | [Related Topics](#RelatedTopics)
 
 
 <a id="Description"></a>
