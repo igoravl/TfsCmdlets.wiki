@@ -16,8 +16,6 @@ Get-TfsTeamProject [[-Project] <Object>] [[-Collection] <Object>] [-Credential <
 
 # Get current
 Get-TfsTeamProject [[-Current]] [-Credential <PSCredential>] [<CommonParameters>]
-
-
 ```
 
 ### Index
