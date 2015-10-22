@@ -10,4 +10,4 @@ Coming soon.
 
 ## Documentation ##
 
-Online help for the latest version of TfsCmdlets can be found [here](docs/latest/TfsCmdlets).
+Online help for the latest version of TfsCmdlets can be found [here](docindex).
