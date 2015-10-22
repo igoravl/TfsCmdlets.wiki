@@ -1,6 +1,6 @@
 ### [Administration](Admin) ###
 
-- [Get-TfsInstallationPath](Admin/Get-TfsInstallationPath)
+- [Get-TfsInstallationPath](Get-TfsInstallationPath)
 
 ### [Areas and Iterations](AreaIteration) ###
 
