@@ -13,7 +13,7 @@ Get-TfsHttpClient [-Type] <String> [-Collection <Object>] [<CommonParameters>]
 
 ### Index
 
-[Detailed Description](#Description) | [Parameters](#Parameters) | [Inputs](#Inputs) | [Outputs](#Outputs) | [Related Topics](#RelatedTopics)
+[Detailed Description](#Description) | [Parameters](#Parameters) | [Related Topics](#RelatedTopics)
 
 <a id="Description"></a>
 ### Detailed Description 
@@ -32,20 +32,7 @@ Get-TfsHttpClient [-Type] <String> [-Collection <Object>] [<CommonParameters>]
 
 [Go to top](#top)
 
-<a id="Inputs"></a>
-### Inputs
-The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Get-TfsHttpClient
-
-[Go to top](#Top)
-
-<a id="Outputs"></a>
-### Outputs
-The output type is the type of the objects that the cmdlet emits.
-
-[Go to top](#Top)
 
 
 

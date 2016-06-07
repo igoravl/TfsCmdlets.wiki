@@ -37,14 +37,15 @@ Import-TfsWorkItemType [[-Xml] <XmlDocument>] [-Project <Object>] [-Collection <
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Import-TfsWorkItemType
+* [System.Xml.XmlDocument](https://msdn.microsoft.com/en-us/library/System.Xml.XmlDocument)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [Microsoft.TeamFoundation.WorkItemTracking.Client.WorkItemType](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.WorkItemType)[]
 
 [Go to top](#Top)
 

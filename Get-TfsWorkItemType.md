@@ -8,7 +8,7 @@ Gets one or more Work Item Type definitions from a team project.
 ### Syntax
 
 ```PowerShell
-Get-TfsWorkItemType [[-Type] <String>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
+Get-TfsWorkItemType [[-Type] <Object>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
 ```
 
 ### Index
@@ -37,14 +37,16 @@ Get-TfsWorkItemType [[-Type] <String>] [-Project <Object>] [-Collection <Object>
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Get-TfsWorkItemType
+* [Microsoft.TeamFoundation.WorkItemTracking.Client.Project](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.Project)
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [Microsoft.TeamFoundation.WorkItemTracking.Client.WorkItemType](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.WorkItemType)
 
 [Go to top](#Top)
 

@@ -37,14 +37,16 @@ Get-TfsGitRepository [[-Name] <String>] [[-Project] <Object>] [[-Collection] <Ob
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Get-TfsGitRepository
+* [Microsoft.TeamFoundation.WorkItemTracking.Client.Project](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.Project)
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [Microsoft.TeamFoundation.SourceControl.WebApi.GitRepository](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.SourceControl.WebApi.GitRepository)
 
 [Go to top](#Top)
 

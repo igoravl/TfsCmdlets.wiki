@@ -38,14 +38,16 @@ Rename-TfsTeam [[-Team] <Object>] [-NewName <String>] [-Project <Object>] [-Coll
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Rename-TfsTeam
+* [Microsoft.TeamFoundation.Client.TeamFoundationTeam](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.Client.TeamFoundationTeam)
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [Microsoft.TeamFoundation.Client.TeamFoundationTeam](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.Client.TeamFoundationTeam)
 
 [Go to top](#Top)
 

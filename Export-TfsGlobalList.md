@@ -36,14 +36,17 @@ Export-TfsGlobalList [[-Name] <String>] [[-Collection] <Object>] [<CommonParamet
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Export-TfsGlobalList
+* [Microsoft.TeamFoundation.Client.TfsTeamProjectCollection](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.Client.TfsTeamProjectCollection)
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
+* [System.Uri](https://msdn.microsoft.com/en-us/library/System.Uri)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [System.Xml.XmlDocument](https://msdn.microsoft.com/en-us/library/System.Xml.XmlDocument)
 
 [Go to top](#Top)
 

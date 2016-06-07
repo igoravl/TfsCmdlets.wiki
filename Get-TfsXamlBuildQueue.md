@@ -13,7 +13,7 @@ Get-TfsXamlBuildQueue [[-BuildDefinition] <Object>] [-Project <Object>] [-Collec
 
 ### Index
 
-[Detailed Description](#Description) | [Parameters](#Parameters) | [Inputs](#Inputs) | [Outputs](#Outputs) | [Examples](#Examples) | [Related Topics](#RelatedTopics)
+[Detailed Description](#Description) | [Parameters](#Parameters) | [Outputs](#Outputs) | [Examples](#Examples) | [Related Topics](#RelatedTopics)
 
 <a id="Description"></a>
 ### Detailed Description 
@@ -33,20 +33,7 @@ Get-TfsXamlBuildQueue [[-BuildDefinition] <Object>] [-Project <Object>] [-Collec
 
 [Go to top](#top)
 
-<a id="Inputs"></a>
-### Inputs
-The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Get-TfsXamlBuildQueue
-
-[Go to top](#Top)
-
-<a id="Outputs"></a>
-### Outputs
-The output type is the type of the objects that the cmdlet emits.
-
-[Go to top](#Top)
 
 
 <a id="Examples"></a>

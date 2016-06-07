@@ -1,6 +1,6 @@
 ### [Administration](Admin) ###
 
-- [Get-TfsInstallationPath](Admin/Get-TfsInstallationPath)
+- [Get-TfsInstallationPath](Get-TfsInstallationPath)
 
 ### [Areas and Iterations](AreaIteration) ###
 
@@ -73,7 +73,7 @@
 - [Remove-TfsTeamProjectCollection](Remove-TfsTeamProjectCollection)
 - [Start-TfsTeamProjectCollection](Start-TfsTeamProjectCollection)
 
-### [WorkItem](WorkItem) ###
+### [Work Items](WorkItem) ###
 
 - [Export-TfsWorkItemType](Export-TfsWorkItemType)
 - [Get-TfsWorkItem](Get-TfsWorkItem)

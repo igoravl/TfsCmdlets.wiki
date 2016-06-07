@@ -8,7 +8,7 @@ Create a new Iteration ("Iteration Path") in the given Team Project.
 ### Syntax
 
 ```PowerShell
-New-TfsIteration [-Iteration] <Object> [-StartDate <DateTime>] [-FinishDate <DateTime>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
+New-TfsIteration [-Iteration] <String> [-StartDate <DateTime>] [-FinishDate <DateTime>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
 ```
 
 ### Index
@@ -39,14 +39,15 @@ New-TfsIteration [-Iteration] <Object> [-StartDate <DateTime>] [-FinishDate <Dat
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to New-TfsIteration
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [Microsoft.TeamFoundation.Server.NodeInfo](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.Server.NodeInfo)
 
 [Go to top](#Top)
 

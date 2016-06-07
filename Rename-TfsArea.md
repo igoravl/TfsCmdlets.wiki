@@ -13,7 +13,7 @@ Rename-TfsArea [-Area] <Object> [[-NewName] <String>] [-Project <Object>] [-Coll
 
 ### Index
 
-[Detailed Description](#Description) | [Parameters](#Parameters) | [Inputs](#Inputs) | [Outputs](#Outputs) | [Related Topics](#RelatedTopics)
+[Detailed Description](#Description) | [Parameters](#Parameters) | [Inputs](#Inputs) | [Related Topics](#RelatedTopics)
 
 <a id="Description"></a>
 ### Detailed Description 
@@ -38,14 +38,16 @@ Rename-TfsArea [-Area] <Object> [[-NewName] <String>] [-Project <Object>] [-Coll
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Rename-TfsArea
+* [Microsoft.TeamFoundation.WorkItemTracking.Client.Project](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.Project)
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+
 
 [Go to top](#Top)
 

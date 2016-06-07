@@ -37,14 +37,16 @@ Get-TfsIteration [[-Iteration] <Object>] [-Project <Object>] [-Collection <Objec
 ### Inputs
 The input type is the type of the objects that you can pipe to the cmdlet.
 
-* [System.Object](https://msdn.microsoft.com/en-us/library/System.Object)
-  You can pipe bla to Get-TfsIteration
+* [Microsoft.TeamFoundation.WorkItemTracking.Client.Project](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.Project)
+* [System.String](https://msdn.microsoft.com/en-us/library/System.String)
 
 [Go to top](#Top)
 
 <a id="Outputs"></a>
 ### Outputs
 The output type is the type of the objects that the cmdlet emits.
+
+* [Microsoft.TeamFoundation.Server.NodeInfo](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.Server.NodeInfo)
 
 [Go to top](#Top)
 
