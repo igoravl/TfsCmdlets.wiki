@@ -34,6 +34,7 @@ Rename-TfsGitRepository [-Repository] <Object> [-NewName] <String> [-Project <Ob
 | Passthru | Returns the results of the command. By default, this cmdlet does not generate any output. |
 | WhatIf | _N/A_ |
 | Confirm | _N/A_ |
+| CommonParameters | This cmdlet supports the common parameters: -Verbose, -Debug, -ErrorAction, -ErrorVariable, -OutBuffer, and -OutVariable. For more information, see [About Common Parameter](https://technet.microsoft.com/en-us/library/hh847884.aspx) |
 
 [Go to top](#top)
 

@@ -41,22 +41,18 @@
 - [Remove-TfsGlobalList](Remove-TfsGlobalList)
 - [Set-TfsGlobalList](Set-TfsGlobalList)
 
-### [Git Repositories](Git) ###
-
-- [New-TfsGitRepository](New-TfsGitRepository)
-
 ### [Process Templates](ProcessTemplate) ###
 
 - [Export-TfsProcessTemplate](Export-TfsProcessTemplate)
 - [Get-TfsProcessTemplate](Get-TfsProcessTemplate)
+- [Import-TfsProcessTemplate](Import-TfsProcessTemplate)
 
 ### [Teams](Team) ###
 
-- [Add-TfsTeamField](Add-TfsTeamField)
 - [Get-TfsTeam](Get-TfsTeam)
-- [Get-TfsTeamSettingsConfigurationService](Get-TfsTeamSettingsConfigurationService)
 - [New-TfsTeam](New-TfsTeam)
 - [Remove-TfsTeam](Remove-TfsTeam)
+- [Rename-TfsTeam](Rename-TfsTeam)
 - [Set-TfsTeam](Set-TfsTeam)
 
 ### [Team Projects](TeamProject) ###
@@ -71,16 +67,19 @@
 - [Mount-TfsTeamProjectCollection](Mount-TfsTeamProjectCollection)
 - [New-TfsTeamProjectCollection](New-TfsTeamProjectCollection)
 - [Remove-TfsTeamProjectCollection](Remove-TfsTeamProjectCollection)
-- [Start-TfsTeamProjectCollection](Start-TfsTeamProjectCollection)
+- [Stop-TfsTeamProjectCollection](Stop-TfsTeamProjectCollection)
 
 ### [Work Items](WorkItem) ###
 
+- [Copy-TfsWorkItem](Copy-TfsWorkItem)
 - [Export-TfsWorkItemType](Export-TfsWorkItemType)
 - [Get-TfsWorkItem](Get-TfsWorkItem)
+- [Get-TfsWorkItemHistory](Get-TfsWorkItemHistory)
 - [Get-TfsWorkItemType](Get-TfsWorkItemType)
 - [Import-TfsWorkItemType](Import-TfsWorkItemType)
 - [New-TfsWorkItem](New-TfsWorkItem)
 - [Remove-TfsWorkItem](Remove-TfsWorkItem)
+- [Set-TfsWorkItem](Set-TfsWorkItem)
 
 ### [XAML Builds](XamlBuild) ###
 
@@ -88,5 +87,5 @@
 - [Get-TfsXamlBuildController](Get-TfsXamlBuildController)
 - [Get-TfsXamlBuildDefinition](Get-TfsXamlBuildDefinition)
 - [Get-TfsXamlBuildQueue](Get-TfsXamlBuildQueue)
-- [New-TfsBuildService](New-TfsBuildService)
 - [Start-TfsXamlBuild](Start-TfsXamlBuild)
+
