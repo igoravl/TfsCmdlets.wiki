@@ -41,4 +41,4 @@ This module contains cmdlets to maintain and administer XAML Builds and their in
 
 
 ---
-*TfsCmdlets version 1.0.0-alpha8. Documentation generated on 18/jun/2016*
+*TfsCmdlets version 1.0.0.1. Documentation generated on 18/jun/2016*
