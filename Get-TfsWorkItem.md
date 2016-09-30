@@ -18,10 +18,7 @@ Get-TfsWorkItem [-WorkItem] <Object> -AsOf <DateTime> [-Macros <Hashtable>] [-Pr
 Get-TfsWorkItem [-WorkItem] <Object> [-Revision <Int32>] [-Macros <Hashtable>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
 
 # Query by WIQL
-Get-TfsWorkItem -QueryText <String> [-Macros <Hashtable>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
-
-# Query by saved query
-Get-TfsWorkItem -StoredQueryPath <String> [-Macros <Hashtable>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
+Get-TfsWorkItem -Query <String> [-Macros <Hashtable>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
 
 # Query by filter
 Get-TfsWorkItem -Filter <String> [-Macros <Hashtable>] [-Project <Object>] [-Collection <Object>] [<CommonParameters>]
@@ -46,14 +43,12 @@ Get-TfsWorkItem -Filter <String> [-Macros <Hashtable>] [-Project <Object>] [-Col
 | WorkItem | _N/A_ |
 | Revision | _N/A_ |
 | AsOf | _N/A_ |
-| QueryText | _N/A_ |
-| StoredQueryPath | _N/A_ |
+| Query | _N/A_ |
 | Filter | _N/A_ |
 | Text | _N/A_ |
 | Macros | _N/A_ |
 | Project | Specifies either the name of the Team Project or a previously initialized [Microsoft.TeamFoundation.WorkItemTracking.Client.Project](https://msdn.microsoft.com/en-us/library/Microsoft.TeamFoundation.WorkItemTracking.Client.Project) object to connect to. If omitted, it defaults to the connection opened by [Connect-TfsTeamProject](Connect-TfsTeamProject) (if any).  For more details, see the [Get-TfsTeamProject](Get-TfsTeamProject) cmdlet. |
 | Collection | Specifies either a URL/name of the Team Project Collection to connect to, or a previously initialized TfsTeamProjectCollection object.  When using a URL, it must be fully qualified. The format of this string is as follows:  http[s]://<ComputerName>:<Port>/[<TFS-vDir>/]<CollectionName>  Valid values for the Transport segment of the URI are HTTP and HTTPS. If you specify a connection URI with a Transport segment, but do not specify a port, the session is created with standards ports: 80 for HTTP and 443 for HTTPS.  To connect to a Team Project Collection by using its name, a TfsConfigurationServer object must be supplied either via -Server argument or via a previous call to the [Connect-TfsConfigurationServer](Connect-TfsConfigurationServer) cmdlet.  For more details, see the [Get-TfsTeamProjectCollection](Get-TfsTeamProjectCollection) cmdlet. |
-| CommonParameters | This cmdlet supports the common parameters: -Verbose, -Debug, -ErrorAction, -ErrorVariable, -OutBuffer, and -OutVariable. For more information, see [About Common Parameter](https://technet.microsoft.com/en-us/library/hh847884.aspx) |
 
 [Go to top](#top)
 

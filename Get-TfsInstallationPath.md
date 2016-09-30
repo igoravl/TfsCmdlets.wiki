@@ -8,7 +8,7 @@ Gets the installation path of a given Team Foundation Server component.
 ### Syntax
 
 ```PowerShell
-Get-TfsInstallationPath [[-Computer] <String>] [[-Component] <String>] [[-Version] <String>] [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-TfsInstallationPath [[-Computer] <Object>] [[-Component] <String>] [-Version] <String> [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ### Index
@@ -27,11 +27,10 @@ Get-TfsInstallationPath [[-Computer] <String>] [[-Component] <String>] [[-Versio
 
 | Parameter | Description |
 | :--- | :--- |
-| Computer | _N/A_ |
-| Component | _N/A_ |
-| Version | _N/A_ |
-| Credential | _N/A_ |
-| CommonParameters | This cmdlet supports the common parameters: -Verbose, -Debug, -ErrorAction, -ErrorVariable, -OutBuffer, and -OutVariable. For more information, see [About Common Parameter](https://technet.microsoft.com/en-us/library/hh847884.aspx) |
+| Computer | The machine name of the server where the TFS component is installed. It must be properly configured for PowerShell Remoting in case it's a remote machine. If omitted, defaults to the local machine where the script is being run. Optionally, a [System.Management.Automation.Runspaces.PSSession](https://msdn.microsoft.com/en-us/library/System.Management.Automation.Runspaces.PSSession) object pointing to a previously opened PowerShell Remote session can be provided instead. |
+| Component | Indicates the TFS component whose installation path is being searched for. For the main TFS installation directory, use BaseInstallation. |
+| Version | The TFS version number, in the format '##.#'. For TFS 2015, use '14.0' |
+| Credential | The user credentials to be used to access a remote machine. Those credentials must have the required permission to execute a PowerShell Remote session on that computer and also the permission to access the Windows Registry. |
 
 [Go to top](#top)
 

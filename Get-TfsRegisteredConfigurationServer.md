@@ -28,7 +28,6 @@ Get-TfsRegisteredConfigurationServer [[-Name] <String>] [<CommonParameters>]
 | Parameter | Description |
 | :--- | :--- |
 | Name | _N/A_ |
-| CommonParameters | This cmdlet supports the common parameters: -Verbose, -Debug, -ErrorAction, -ErrorVariable, -OutBuffer, and -OutVariable. For more information, see [About Common Parameter](https://technet.microsoft.com/en-us/library/hh847884.aspx) |
 
 [Go to top](#top)
 

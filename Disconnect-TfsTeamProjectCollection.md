@@ -25,21 +25,13 @@ The Disconnect-TfsTeamProjectCollection cmdlet removes the global variable set b
 <a id="Parameters"></a>
 ### Parameters
 
-| Parameter | Description |
-| :--- | :--- |
-| CommonParameters | This cmdlet supports the common parameters: -Verbose, -Debug, -ErrorAction, -ErrorVariable, -OutBuffer, and -OutVariable. For more information, see [About Common Parameter](https://technet.microsoft.com/en-us/library/hh847884.aspx) |
+
 
 [Go to top](#top)
 
 
 
 
-<a id="Examples"></a>
-### Examples
-
-
-
-[Go to top](#Top)
 
 ### Related Topics
 
