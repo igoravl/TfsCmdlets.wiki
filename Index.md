@@ -35,10 +35,13 @@ Cmdlets to maintain and administer Team Project Collections
 ### [Work Items](WorkItem) ###
 Cmdlets to query, edit and administer work items
 
+### [Work Items Queries](WorkItemQuery) ###
+Cmdlets to query, edit and administer saved work items queries
+
 ### [XAML Builds](XamlBuild) ###
 Cmdlets to maintain and administer XAML Builds and their infrastructure (controllers, agents etc.)
 
 
 
 ---
-*TfsCmdlets version 1.0.0.1. Documentation generated on 18/jun/2016*
+*TfsCmdlets version 1.0.0.1. Documentation generated on 30/Sep2016*
